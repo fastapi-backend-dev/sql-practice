@@ -1,1 +1,1 @@
-"# Python Practice - Backend Sprint" 
+"# SQL Practice - Backend Sprint" 
