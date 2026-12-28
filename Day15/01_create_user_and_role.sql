@@ -1,0 +1,6 @@
+CREATE USER kalyan
+WITH PASSWORD 'kalyan1234';
+
+
+CREATE ROLE gokul
+WITH LOGIN PASSWORD 'gokul1234';
